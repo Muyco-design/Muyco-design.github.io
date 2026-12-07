@@ -1,0 +1,27 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 30px;
+  background-color: white;
+}
+
+table{
+  width: 100%;
+  border: 2px solid black;
+  border-spacing: 2px;
+  text-align: center;
+}
+
+th{
+  background-color: red;
+  border: 2px solid black;
+ 
+}
+
+td{
+  border: 2px solid black;
+}
+
+.row1{
+  background-color: chocolate;
+}
+

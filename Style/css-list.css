@@ -1,0 +1,10 @@
+.OrderedList{
+  list-style-type: upper-roman;
+  list-style-position: outside;
+}
+
+
+.UnorderedList{
+  list-style-type: circle;
+  list-style-position: inside;
+}

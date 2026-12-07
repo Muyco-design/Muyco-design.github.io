@@ -1,0 +1,56 @@
+.englishColor{
+  font-style: italic;
+  font-size: xx-large;
+  text-align: center;
+  letter-spacing: 5px;
+  font-weight: bold;
+  color: blue;
+  text-shadow: 5px 2px 5px black;
+  background-color: bisque;
+  border-style:double;
+  border-radius: 15%;
+  padding: 1%;
+  border-width: 5cap;
+  border-color: rgb(243, 3, 3);
+}
+
+.activity{
+
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: underline;
+  letter-spacing: 5px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: xx-large;
+  font-weight: bolder;
+  color: blue; 
+  text-shadow: 2px 2px 5px red;
+}
+
+.CO{
+  text-align: center;
+  font-weight: bolder;
+  font-style: italic;
+  font-family: Georgia, serif;
+}
+
+li{
+  margin-bottom: 20px;
+  list-style-position: outside;
+}
+
+.first{
+  font-weight: bold;
+}
+
+.second{
+  word-spacing: 50%;
+}
+
+.third{
+  text-decoration: line-through;
+}
+
+.seventh{
+  letter-spacing: 5px;
+}

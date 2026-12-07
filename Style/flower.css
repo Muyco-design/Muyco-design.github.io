@@ -1,0 +1,226 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        135deg, #ffe6f0, #f8c8dc, #e9d5ff
+    );
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+.scene {
+    text-align: center;
+}
+
+h1 {
+    color: #9d3565;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #9d3565;
+    font-size: 16px;
+}
+
+.bouquet {
+    position: relative;
+    width: 400px;
+    height: 480px;
+    margin: 20px auto;
+    animation: rotateBouquet 8s ease-in-out infinite;
+}
+
+/* FLOWER DESIGN */
+.flower {
+    position: absolute;
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3;
+    animation: spin 5s linear infinite;
+}
+
+/* PETALS */
+.flower::before {
+    content: "";
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    background: inherit;
+    border-radius: 20px;
+    transform: rotate(45deg);
+    z-index: -1;
+}
+
+/* FLOWER CENTERS */
+.flower span {
+    width: 45px;
+    height: 45px;
+    background: #fff5b7;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+    color: #704020;
+    box-shadow: 0 2px 5px #0002;
+}
+
+/* FLOWER POSITIONS */
+.flower1 {
+    top: 30px;
+    left: 155px;
+    background: #ff6b9a;
+}
+
+.flower2 {
+    top: 80px;
+    left: 65px;
+    background: #ffb347;
+}
+
+.flower3 {
+    top: 80px;
+    right: 65px;
+    background: #c084fc;
+}
+
+.flower4 {
+    top: 155px;
+    left: 15px;
+    background: #ff8fab;
+}
+
+.flower5 {
+    top: 155px;
+    right: 15px;
+    background: #87ceeb;
+}
+
+.flower6 {
+    top: 165px;
+    left: 155px;
+    background: #ffcf56;
+}
+
+.flower7 {
+    top: 245px;
+    left: 85px;
+    background: #f48fb1;
+}
+
+.flower8 {
+    top: 245px;
+    right: 85px;
+    background: #a5d6a7;
+}
+
+/* STEMS */
+.stems {
+    position: absolute;
+    width: 15px;
+    height: 230px;
+    background: #438b50;
+    top: 215px;
+    left: 192px;
+    border-radius: 10px;
+    z-index: 1;
+}
+
+.stems::before,
+.stems::after {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 210px;
+    background: #438b50;
+    border-radius: 10px;
+    transform-origin: bottom;
+}
+
+.stems::before {
+    transform: rotate(-25deg);
+}
+
+.stems::after {
+    transform: rotate(25deg);
+}
+
+/* BOUQUET WRAPPER */
+.wrapper {
+    position: absolute;
+    width: 200px;
+    height: 190px;
+    top: 290px;
+    left: 100px;
+    background: #e8b58b;
+    clip-path: polygon(
+        0 0, 100% 0, 65% 100%, 35% 100%
+    );
+    z-index: 2;
+}
+
+/* RIBBON */
+.ribbon {
+    position: absolute;
+    width: 75px;
+    height: 30px;
+    background: #e75480;
+    top: 390px;
+    left: 162px;
+    border-radius: 50%;
+    z-index: 4;
+    box-shadow: 0 3px 5px #0003;
+}
+
+/* ANIMATIONS */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotateBouquet {
+    0%, 100% {
+        transform: rotate(-8deg);
+    }
+
+    50% {
+        transform: rotate(8deg);
+    }
+}
+
+@media (max-width: 450px) {
+    .bouquet {
+        transform-origin: top center;
+        scale: 0.8;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bouquet,
+    .flower {
+        animation: none;
+    }
+}
